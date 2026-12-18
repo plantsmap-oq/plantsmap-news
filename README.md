@@ -8,6 +8,6 @@ App: https://plantsmap.openquadrat.com
 What's new: https://plantsmap.openquadrat.com/changelog.html
 Website: https://openquadrat.org
 
-For help or a complaint, please write to plantsmap@openquadrat.com rather than here. We answer email faster than comments.
+For help, write to hello@openquadrat.org. For a complaint, write to plantsmap@openquadrat.com. Please use email rather than comments here, because we answer email faster.
 
 This repository holds announcements only. The app's code is not here.
